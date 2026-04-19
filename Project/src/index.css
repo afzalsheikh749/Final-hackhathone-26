@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --primary-bg: #f5f3ef; /* Halka off-white jo image mein hai */
+  --card-bg: #ffffff;
+  --dark-accent: #1a1d1f; /* Dark header color */
+  --teal-accent: #0ca38a; /* Buttons color */
+}
+
+body {
+  background-color: var(--primary-bg);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--dark-accent);
+}
+
+.premium-card {
+  background: var(--card-bg);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+}
